@@ -1,34 +1,29 @@
 <template>
-  <footer>
-    <div class="flex flex-col items-center md:items-start justify-center md:mt-4 md:ml-20">
-      <h2 class=" text-2xl md:text-5xl lg:text-6xl font-mono font-bold mt-4 md:mt-8 ml-2" id="contact">
-        Get in Touch
-      </h2>
-      <div>
-        <ul class="flex md:mt-6 mt-4">
-          <SocialLink v-for="social in socialLinks" :key="social.image" :url="social.url" :src="social.image"
-            :alt="social.alt" :aria-label="social.ariaLabel" />
-        </ul>
+  <footer id="contact" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-copy">
+        <h2>Good systems start with a conversation.</h2>
+        <p>I’m open to thoughtful conversations about backend engineering, finance products, and the work behind dependable services.</p>
+        <a class="footer-email" href="mailto:tammyalemu@gmail.com">Email Tammy Alemu <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="text-xs/5 mx-4 items-center opacity-75">
-        I am open to creative ideas or opportunities to be part of your vision.
-      </p>
+      <ul class="footer-social" aria-label="Social profiles">
+        <li><a href="https://github.com/dev-tams" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://linkedin.com/in/tammyalemu" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://x.com/tammyalemu" target="_blank" rel="noopener noreferrer">X <span aria-hidden="true">↗</span></a></li>
+      </ul>
     </div>
-
-
-    <div class="flex flex-col items-center justify-center my-8 text-xs opacity-75 ">
-      <hr class="w-full my-4">
-      <p>Tammy Alemu | Copyright &copy; {{ year }}</p>
-    </div>
+    <div class="footer-bottom footer-inner"><p>Tammy Alemu</p><p>© {{ year }}</p></div>
   </footer>
 </template>
 
 <script setup>
-const socialLinks = [
-  { image: '/images/mail.svg', url: 'mailto:tammyalemu@gmail.com', alt: "Email", ariaLabel: "Email Tammy Alemu" },
-  { image: '/images/linkedin.svg', url: 'https://linkedin.com/in/tammyalemu', alt: "LinkedIn", ariaLabel: "LinkedIn profile" },
-  { image: '/images/twitter.svg', url: 'https://x.com/tammyalemu', alt: "X", ariaLabel: "X profile" },
-]
-import SocialLink from '../components/SocialLink.vue' 
 const year = new Date().getFullYear()
 </script>
+
+<style scoped>
+.footer-social { display: grid; gap: .5rem; min-width: 150px; margin: 0; padding: 0; list-style: none; }
+.footer-social a { display: inline-flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 1rem; color: #f3f7f7; text-decoration-color: #859899; text-underline-offset: .25em; }
+.footer-social a:hover { color: #e3f2d8; }
+.footer-bottom { align-items: center; }
+@media (max-width: 760px) { .footer-social { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-top: 2rem; } }
+</style>

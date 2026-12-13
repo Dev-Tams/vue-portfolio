@@ -9,7 +9,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "aos": "^2.3.4",
     "tailwindcss": "^3.4.17",
     "vue": "^3.5.13"
   },

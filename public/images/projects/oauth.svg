@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">OAuth API project artwork</title><desc id="desc">An authentication request passing through authorization and returning a protected session.</desc>
+  <rect width="1200" height="675" fill="#e3e9eb"/><text x="76" y="90" fill="#172126" font-family="sans-serif" font-size="22" font-weight="700">OAUTH API</text><text x="76" y="129" fill="#46565d" font-family="sans-serif" font-size="16">IDENTITY AND ACCESS</text>
+  <rect x="76" y="194" width="1048" height="318" rx="7" fill="#172126"/><circle cx="111" cy="230" r="7" fill="#c8dda9"/><circle cx="135" cy="230" r="7" fill="#829899"/><circle cx="159" cy="230" r="7" fill="#829899"/><path d="M76 253h1048" stroke="#46565d" stroke-width="2"/>
+  <text x="124" y="310" fill="#c8dda9" font-family="monospace" font-size="19">POST /oauth/authorize</text><text x="124" y="352" fill="#c3cecf" font-family="monospace" font-size="17">client_id: web-client</text><text x="124" y="386" fill="#c3cecf" font-family="monospace" font-size="17">provider: google</text>
+  <path d="M124 423h390" stroke="#46565d" stroke-width="2"/><circle cx="140" cy="462" r="10" fill="#c8dda9"/><text x="168" y="468" fill="#f3f7f7" font-family="monospace" font-size="17">200  access token issued</text>
+  <rect x="782" y="292" width="265" height="154" rx="6" fill="#25363c" stroke="#75898d" stroke-width="2"/><path d="M875 367v-17a40 40 0 0 1 80 0v17" fill="none" stroke="#c8dda9" stroke-width="8"/><rect x="861" y="362" width="108" height="66" rx="7" fill="#c8dda9"/><circle cx="915" cy="390" r="7" fill="#172126"/><path d="M915 395v13" stroke="#172126" stroke-width="5"/>
+  <text x="76" y="594" fill="#172126" font-family="sans-serif" font-size="42" font-weight="700">A clear contract for sign-in.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Eco Renew project artwork</title><desc id="desc">Material recovery illustrated as a circular network connecting collection, sorting, and reuse.</desc>
+  <rect width="1200" height="675" fill="#dce9e8"/><path d="M0 500H1200" stroke="#aec2c2" stroke-width="2"/>
+  <text x="76" y="90" fill="#172126" font-family="sans-serif" font-size="22" font-weight="700">ECO RENEW</text><text x="76" y="129" fill="#46565d" font-family="sans-serif" font-size="16">COMMUNITY MATERIALS NETWORK</text>
+  <circle cx="605" cy="344" r="182" fill="none" stroke="#789393" stroke-width="2" stroke-dasharray="5 13"/>
+  <path d="M468 258a160 160 0 0 1 260 18M746 318a160 160 0 0 1-88 173M532 480a160 160 0 0 1-91-170" fill="none" stroke="#315e16" stroke-width="8" stroke-linecap="round"/>
+  <path d="m702 261 32 9-19 27M663 476l-21 25-10-31M446 335l-13-30 32 3" fill="#315e16"/>
+  <circle cx="605" cy="344" r="86" fill="#172126"/><path d="M575 356h61m-50-27h37m-35 54h33" stroke="#e3f2d8" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="466" cy="239" r="34" fill="#f3f7f7" stroke="#315e16" stroke-width="3"/><path d="M455 242h22m-11-12v24" stroke="#315e16" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="755" cy="317" r="34" fill="#f3f7f7" stroke="#315e16" stroke-width="3"/><path d="M742 322h26l-4-15h-18z" fill="none" stroke="#315e16" stroke-width="3"/>
+  <circle cx="650" cy="510" r="34" fill="#f3f7f7" stroke="#315e16" stroke-width="3"/><path d="M638 513h24m-19-11h14m-14 21h14" stroke="#315e16" stroke-width="3" stroke-linecap="round"/>
+  <text x="76" y="573" fill="#172126" font-family="sans-serif" font-size="42" font-weight="700">Waste, back in circulation.</text><text x="1080" y="573" fill="#46565d" font-family="sans-serif" font-size="16" text-anchor="end">NIGERIA / COMMUNITY</text>
+</svg>

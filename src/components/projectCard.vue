@@ -1,26 +1,16 @@
 <template>
-  <div class="project-card w-56 h-80  md:h-[23rem] md:w-[23rem] md:text-sm bg-white/5 backdrop-blur-md border
-     border-white/10 p-6 rounded-xl transition-transform duration-300 hover:scale-[1.01] hover:-rotate-[.3deg] ">
-    <a :href="url" target="_blank" rel="noopener noreferrer">
-      <h3 class="text-sm opacity-80 font-semibold">{{ title }}</h3>
-      <div class="mb-4 mt-2 md:m-0">
-        <img :src="srcset" :alt="title + ' image'">
-      </div>
-      <p class="text-sm/4 sm:text-sm mt-2  opacity-75">{{ description }}</p>
+  <article class="project-card">
+    <a class="project-image-link" :href="url" target="_blank" rel="noopener noreferrer" :aria-label="`Open ${title}`">
+      <img :src="image" :alt="`${title}: an explanatory diagram of the project`" width="1200" height="675" loading="lazy">
     </a>
-  </div>
+    <div class="project-copy">
+      <h3><a :href="url" target="_blank" rel="noopener noreferrer">{{ title }} <span aria-hidden="true">↗</span></a></h3>
+      <p>{{ description }}</p>
+      <a class="project-action" :href="url" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a>
+    </div>
+  </article>
 </template>
 
-  
-  <script setup>
-  defineProps(['url', 'srcset','title', 'description'])
-  </script>
-  
-  <style scoped>
-  .project-card {
-    border: 1px solid #ccc;
-    padding: 1rem;
-    margin: 1rem 0;
-  }
-  </style>
-  
+<script setup>
+defineProps(['url', 'image', 'title', 'description'])
+</script>
