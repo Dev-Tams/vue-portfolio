@@ -1,8 +1,8 @@
 <template>
   <div class="regal-page">
     <header class="regal-header">
-      <a class="regal-nav-link regal-connect" href="mailto:tammyalemu@gmail.com">Connect <span aria-hidden="true">↗</span></a>
-      <a class="regal-nav-link regal-full-link" href="/portfolio">Full portfolio <span aria-hidden="true">↗</span></a>
+      <a class="regal-nav-link regal-connect" href="mailto:tammyalemu@gmail.com">Connect <span aria-hidden="true">→</span></a>
+      <a class="regal-nav-link regal-full-link" href="/portfolio">Full portfolio <span aria-hidden="true">→</span></a>
     </header>
 
     <main>
@@ -19,8 +19,8 @@
         </figure>
         <h1 id="regal-title">Tammy Alemu</h1>
         <p class="regal-role">Backend engineer <span aria-hidden="true">/</span> systems builder</p>
-        <p class="regal-intro">I build dependable APIs and infrastructure for products with real-world rules. I’ve worked on payment and dining products, and led a small engineering team.</p>
-        <p class="regal-location">Based in Lagos, Nigeria. Working with Go, PHP, and PostgreSQL.</p>
+        <p class="regal-intro">I build dependable APIs and infrastructure. I’ve worked on payment products and led an engineering team.</p>
+        <p class="regal-location">Nigeria</p>
       </section>
 
       <section class="regal-work" aria-labelledby="regal-work-title">
@@ -30,8 +30,7 @@
         </div>
         <ul class="regal-project-row" tabindex="0" aria-label="Selected projects. Scroll horizontally to see all projects.">
           <li v-for="project in projects" :key="project.title" class="regal-project">
-            <a :href="project.url" target="_blank" rel="noopener noreferrer">{{ project.title }} <span aria-hidden="true">↗</span></a>
-            <p>{{ project.description }}</p>
+            <a :href="project.url" target="_blank" rel="noopener noreferrer">{{ project.title }} <span aria-hidden="true">→</span></a>
           </li>
         </ul>
       </section>

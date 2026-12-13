@@ -175,7 +175,7 @@ h1 { margin-bottom: var(--space-6); font-size: clamp(3.1rem, 7.4vw, 6.5rem); fon
 .regal-full-link { text-decoration: underline; text-decoration-color: var(--night-line); text-underline-offset: .25em; }
 .regal-hero { display: flex; flex-direction: column; align-items: center; padding: clamp(var(--space-4), 3vw, var(--space-8)) 1rem clamp(var(--space-8), 6vw, var(--space-12)); text-align: center; }
 .regal-portrait { position: relative; width: clamp(168px, 21vw, 224px); margin: 0 0 var(--space-8); }
-.regal-portrait-frame { padding: 8px; border: 1px solid var(--night-line); border-radius: 50%; outline: 1px solid #273550; outline-offset: 5px; }
+.regal-portrait-frame { padding: 8px; border: 1px solid var(--night-line); border-radius: 50%; outline: 1px solid #273550; outline-offset: 5px; box-shadow: 0 0 24px rgb(143 171 255 / 24%), 0 0 54px rgb(91 119 202 / 14%); }
 .regal-portrait-frame img { display: block; width: 100%; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: center; }
 .regal-crown { position: absolute; z-index: 1; top: -27px; left: 50%; width: 42px; height: 32px; color: var(--night-accent); transform: translateX(-50%); }
 .regal-hero h1 { margin: 0; color: var(--night-text); font-size: clamp(3rem, 7.3vw, 5.4rem); font-weight: 600; letter-spacing: -.075em; line-height: 1; text-wrap: balance; }
@@ -188,10 +188,9 @@ h1 { margin-bottom: var(--space-6); font-size: clamp(3.1rem, 7.4vw, 6.5rem); fon
 .regal-work-heading h2 { margin: 0; color: var(--night-text); font-size: 1.35rem; font-weight: 600; letter-spacing: -.035em; }
 .regal-work-heading p { margin: 0; color: var(--night-muted); font-size: .85rem; }
 .regal-project-row { display: flex; gap: var(--space-6); overflow-x: auto; margin: 0; padding: var(--space-2) 2px var(--space-4); list-style: none; scroll-snap-type: x mandatory; scrollbar-color: var(--night-line) var(--night-surface); scrollbar-width: thin; }
-.regal-project { flex: 0 0 clamp(220px, 25vw, 260px); min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--night-line); scroll-snap-align: start; }
+.regal-project { flex: 0 0 clamp(180px, 22vw, 240px); min-width: 0; padding-top: var(--space-3); border-top: 1px solid var(--night-line); scroll-snap-align: start; }
 .regal-project a { display: inline-flex; min-height: 44px; align-items: center; gap: var(--space-2); color: var(--night-accent); font-size: 1.05rem; font-weight: 600; text-decoration: none; }
 .regal-project a:hover { color: var(--night-text); text-decoration: underline; text-underline-offset: .2em; }
-.regal-project p { margin: 0; color: var(--night-muted); font-size: .88rem; line-height: 1.55; }
 .return-to-regal { display: inline-flex; width: fit-content; min-height: 44px; align-items: center; margin: 1rem auto 0; color: var(--text-muted); font-size: .9rem; text-decoration: none; text-underline-offset: .2em; }
 .return-to-regal:hover { color: var(--text); text-decoration: underline; }
 @media (max-width: 480px) {
@@ -199,5 +198,5 @@ h1 { margin-bottom: var(--space-6); font-size: clamp(3.1rem, 7.4vw, 6.5rem); fon
   .regal-header { min-height: 4rem; }
   .regal-hero { padding-top: var(--space-4); }
   .regal-work-heading h2 { font-size: 1.2rem; }
-  .regal-project { flex-basis: min(76vw, 270px); }
+  .regal-project { flex-basis: min(62vw, 230px); }
 }
